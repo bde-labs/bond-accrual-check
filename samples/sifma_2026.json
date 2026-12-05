@@ -1,0 +1,4 @@
+{"holidays":["2026-01-01","2026-01-19","2026-02-16","2026-05-25","2026-06-19","2026-07-03","2026-09-07","2026-10-12","2026-11-11","2026-11-26","2026-12-25"],
+"trades":[
+{"id":"thanksgiving","coupon_rate":"5.000","frequency":2,"maturity":"2031-07-31","dated_date":"2026-01-31","day_count":"30_360_bond_basis","trade_date":"2026-11-25","settle_days":1,"stated_settle_date":"2026-11-27","par":"100000","stated_accrued_days":117,"stated_accrued":"1625.00","clean_price":"100.000000","stated_principal":"100000.00","stated_dirty_total":"101625.00","principal_rule":"exact"}
+]}
